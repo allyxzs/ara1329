@@ -1,0 +1,28 @@
+{
+  "title": "Songs of the Valley Floor",
+  "tradition": "fictional valley folk — replace with your tradition and credits",
+  "ensembleSize": 5,
+  "experienceLevel": 3,
+  "weeks": 8,
+  "weeklyRehearsalHours": 3,
+  "rehearsalCostPerHour": 10,
+  "materialsCost": 120,
+  "budget": 1000,
+  "currency": "USD",
+  "targetSetMinutes": 30,
+  "repertoire": [
+    { "title": "Morning at the Ford", "origin": "river villages (fictional)", "durationMin": 4.5, "difficulty": 2, "energy": 3, "tuning": "standard", "instruments": ["viola caipira", "frame drum", "voice"], "status": "rehearsing", "sourceNote": "taught by a local singer; credit her in the programme" },
+    { "title": "Threshing Dance", "origin": "hill farms (fictional)", "durationMin": 3.5, "difficulty": 4, "energy": 5, "tuning": "open D", "instruments": ["fiddle", "frame drum"], "status": "learning", "sourceNote": "archive recording; credit the collector" },
+    { "title": "Cradle Song", "origin": "mill town (fictional)", "durationMin": 5, "difficulty": 2, "energy": 1, "tuning": "standard", "instruments": ["nylon guitar", "voice"], "status": "ready", "sourceNote": "family song; permission noted" },
+    { "title": "Market Day Reel", "origin": "market town (fictional)", "durationMin": 4, "difficulty": 3, "energy": 4, "tuning": "standard", "instruments": ["fiddle", "accordion", "frame drum"], "status": "learning", "sourceNote": "songbook transcription; verify with source community" },
+    { "title": "Homeward Hymn", "origin": "rail town (fictional)", "durationMin": 4.5, "difficulty": 2, "energy": 2, "tuning": "standard", "instruments": ["viola caipira", "voice"], "status": "ready", "sourceNote": "community choir; credit the arranger" }
+  ],
+  "instruments": [
+    { "name": "viola caipira", "family": "strings", "count": 1, "condition": 80, "tuning": "standard", "costToReady": 50 },
+    { "name": "fiddle", "family": "strings", "count": 1, "condition": 62, "tuning": "standard", "costToReady": 140 },
+    { "name": "frame drum", "family": "percussion", "count": 2, "condition": 90, "tuning": "standard", "costToReady": 0 },
+    { "name": "nylon guitar", "family": "strings", "count": 1, "condition": 78, "tuning": "standard", "costToReady": 35 },
+    { "name": "accordion", "family": "free reed", "count": 1, "condition": 70, "tuning": "standard", "costToReady": 90 },
+    { "name": "voice", "family": "voice", "count": 3, "condition": 95, "tuning": "standard", "costToReady": 0 }
+  ]
+}
